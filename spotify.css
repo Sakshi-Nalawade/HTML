@@ -1,0 +1,17 @@
+.container{
+  background-color: black;
+}
+
+.image{
+  width: 5%;
+  height: 30%;
+  margin: 7px;
+  border-radius: 15px;
+}
+
+.searchbar{
+  background-color: dimgrey;
+  color:darkgrey;
+  flex-direction: column;
+  justify-content: space-between;
+}
